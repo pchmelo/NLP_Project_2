@@ -1,5 +1,3 @@
 .vscode/
-data/cleaned
-data/original_data.pkl
-data/emails*.json
+data/
 outputs/
