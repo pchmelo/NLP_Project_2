@@ -1,0 +1,5 @@
+.vscode/
+data/cleaned
+data/original_data.pkl
+data/emails*.json
+outputs/
