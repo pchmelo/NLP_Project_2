@@ -1,3 +1,6 @@
 .vscode/
 data/
-outputs/
+outputs/**
+!outputs/**/
+!outputs/**/summary.csv
+!outputs/**/lora_summary.csv
