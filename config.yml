@@ -1,0 +1,30 @@
+# ── Prompting Pipeline Configuration ─────────────────────────────────────────
+# Run: python scripts/run_prompting.py [--config config.yml]
+
+model: "qwen2.5:0.5b"
+
+# ── Dataset ───────────────────────────────────────────────────────────────────
+# name options: "emails_body_only" | "original" | "emails_all_features"
+dataset:
+  name: "emails_body_only"  # includes all metadata features (body, subject, sender, etc.)
+  sample_size: 200          # null → use entire dataset (slow); 200 recommended to start
+  random_seed: 42           # keep fixed across models — guarantees identical test emails every run
+  stratify: true            # balanced sampling across Phishing/Valid/Spam
+
+# ── Prompting ─────────────────────────────────────────────────────────────────
+prompting:
+  modes:
+    - few_shot
+  few_shot_k: 3             # examples per class → 9 total examples in the prompt
+
+# ── Ollama API ────────────────────────────────────────────────────────────────
+ollama:
+  base_url: "http://localhost:11434"
+  timeout: 120              # seconds per request before giving up
+  temperature: 0.0          # 0.0 = deterministic
+  max_tokens: 1024          # DeepSeek-R1 needs room for <think>...</think> before the answer; qwen is fine with this too
+
+# ── Output ────────────────────────────────────────────────────────────────────
+output:
+  dir: "results/prompting"
+  save_interval: 10         # checkpoint every N records (in case of crash)
