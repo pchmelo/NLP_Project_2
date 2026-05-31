@@ -1,5 +1,7 @@
 .vscode/
 data/
+models/
+src/
 outputs/**
 !outputs/**/
 !outputs/**/summary.csv
