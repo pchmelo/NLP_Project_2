@@ -1,4 +1,9 @@
 .vscode/
 data/
-outputs/
 .claude/
+models/
+src/
+outputs/**
+!outputs/**/
+!outputs/**/summary.csv
+!outputs/**/lora_summary.csv

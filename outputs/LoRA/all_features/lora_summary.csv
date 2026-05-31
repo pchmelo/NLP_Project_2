@@ -1,0 +1,4 @@
+dataset,model,val_accuracy,val_f1_macro,val_precision_macro,val_recall_macro,test_accuracy,test_f1_macro,test_precision_macro,test_recall_macro,confusion_matrix
+all_features,roberta-base,0.9481911567664135,0.9485480367331599,0.9483883247005723,0.9487516027849825,0.9468512728896828,0.9469949933331706,0.9471790782776671,0.9468921911721374,"[[690   4  46]
+ [  6 722  15]
+ [ 33  15 708]]"
