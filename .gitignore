@@ -1,5 +1,8 @@
 .vscode/
 data/
-outputs/
 models/
 src/
+outputs/**
+!outputs/**/
+!outputs/**/summary.csv
+!outputs/**/lora_summary.csv
