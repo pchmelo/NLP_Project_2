@@ -1,5 +1,6 @@
 .vscode/
 data/
+.claude/
 models/
 src/
 outputs/**
