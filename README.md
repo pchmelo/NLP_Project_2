@@ -1,5 +1,7 @@
 # NLP Assignment 2 — Email Classification
 
+**Project Classification:** 19.0/20.0
+
 **Group 05**
 - Gabriel da Costa Filipe Carvalho (up202208939)
 - Valentina Pereira Cadime (up202206262)
